@@ -1,0 +1,12 @@
+Build akun ke 3
+
+https://make.fun/bounty/btc-race-24h-20261130-0200
+
+Riset baca rules dan susun strategi
+EMA 20 dan EMA 50.
+MACD dan ATR.
+BUY ketika tren naik terkonfirmasi.
+SELL ketika tren berbalik.
+Ukuran posisi menyesuaikan volatilitas.
+Build Tulis entry dari nol — kode fresh, bukan copy-paste.
+Verifikasi Semua quality check harus lolos sebelum submit.
